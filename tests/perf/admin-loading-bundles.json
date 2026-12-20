@@ -1,0 +1,913 @@
+{
+  "note": "Manifest direct entry chunks only. Runtime/framework transitive chunks and async dependency loading are not a complete network budget.",
+  "results": [
+    {
+      "route": "auth/sign-in",
+      "directEntryRawBytes": 280266,
+      "directEntryGzipBytes": 90525,
+      "chunks": [
+        {
+          "file": "static/chunks/1hp4pa_q7pzt2.js",
+          "rawBytes": 148261,
+          "gzipBytes": 48236
+        },
+        {
+          "file": "static/chunks/01vvf5kjbww-0.js",
+          "rawBytes": 36365,
+          "gzipBytes": 10126
+        },
+        {
+          "file": "static/chunks/3hfe7rk01gct7.js",
+          "rawBytes": 27447,
+          "gzipBytes": 8637
+        },
+        {
+          "file": "static/chunks/41pids88q9gdo.js",
+          "rawBytes": 25637,
+          "gzipBytes": 8679
+        },
+        {
+          "file": "static/chunks/0_2rbwssdf0rq.js",
+          "rawBytes": 18658,
+          "gzipBytes": 5267
+        },
+        {
+          "file": "static/chunks/33_zzwyoivzbq.js",
+          "rawBytes": 13675,
+          "gzipBytes": 5217
+        },
+        {
+          "file": "static/chunks/21y1h6xhgs6d3.js",
+          "rawBytes": 8868,
+          "gzipBytes": 3604
+        },
+        {
+          "file": "static/chunks/3gal04wrtkcxt.js",
+          "rawBytes": 1355,
+          "gzipBytes": 759
+        }
+      ],
+      "sourceModules": [
+        {
+          "name": "[project]/src/components/motion/motion-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/33_zzwyoivzbq.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/global-error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/3gal04wrtkcxt.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/auth/auth-card.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/41pids88q9gdo.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/auth/sign-in/sign-in-form.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/41pids88q9gdo.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js"
+          ],
+          "async": false
+        }
+      ]
+    },
+    {
+      "route": "(app)/chat/[[...chatId]]",
+      "directEntryRawBytes": 388160,
+      "directEntryGzipBytes": 123663,
+      "chunks": [
+        {
+          "file": "static/chunks/1hp4pa_q7pzt2.js",
+          "rawBytes": 148261,
+          "gzipBytes": 48236
+        },
+        {
+          "file": "static/chunks/34rhsvs_obpi3.js",
+          "rawBytes": 61508,
+          "gzipBytes": 18157
+        },
+        {
+          "file": "static/chunks/2whuw5seh8ltg.js",
+          "rawBytes": 36808,
+          "gzipBytes": 11464
+        },
+        {
+          "file": "static/chunks/01vvf5kjbww-0.js",
+          "rawBytes": 36365,
+          "gzipBytes": 10126
+        },
+        {
+          "file": "static/chunks/3hfe7rk01gct7.js",
+          "rawBytes": 27447,
+          "gzipBytes": 8637
+        },
+        {
+          "file": "static/chunks/33kyyn39d_0le.js",
+          "rawBytes": 19274,
+          "gzipBytes": 6064
+        },
+        {
+          "file": "static/chunks/0_2rbwssdf0rq.js",
+          "rawBytes": 18658,
+          "gzipBytes": 5267
+        },
+        {
+          "file": "static/chunks/33_zzwyoivzbq.js",
+          "rawBytes": 13675,
+          "gzipBytes": 5217
+        },
+        {
+          "file": "static/chunks/2qo1hc2o2xwgg.js",
+          "rawBytes": 13657,
+          "gzipBytes": 4806
+        },
+        {
+          "file": "static/chunks/21y1h6xhgs6d3.js",
+          "rawBytes": 8868,
+          "gzipBytes": 3604
+        },
+        {
+          "file": "static/chunks/3gal04wrtkcxt.js",
+          "rawBytes": 1355,
+          "gzipBytes": 759
+        },
+        {
+          "file": "static/chunks/0jj1gmdxgb8sg.js",
+          "rawBytes": 1082,
+          "gzipBytes": 581
+        },
+        {
+          "file": "static/chunks/2x9owdfza5sou.js",
+          "rawBytes": 886,
+          "gzipBytes": 519
+        },
+        {
+          "file": "static/chunks/34hpvpfav5s8_.js",
+          "rawBytes": 316,
+          "gzipBytes": 226
+        }
+      ],
+      "sourceModules": [
+        {
+          "name": "[project]/src/components/motion/motion-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/33_zzwyoivzbq.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/global-error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/3gal04wrtkcxt.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-bottom-bar.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-drawer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/nav.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/route-announcer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-overlays.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/chat/chat-sidebar-list.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/chat/chat-context.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/(app)/chat/error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js",
+            "/_next/static/chunks/2x9owdfza5sou.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/(app)/chat/[[...chatId]]/error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js",
+            "/_next/static/chunks/0jj1gmdxgb8sg.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/(app)/chat/[[...chatId]]/chat-view.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/33kyyn39d_0le.js",
+            "/_next/static/chunks/2qo1hc2o2xwgg.js",
+            "/_next/static/chunks/34rhsvs_obpi3.js"
+          ],
+          "async": false
+        }
+      ]
+    },
+    {
+      "route": "(app)/courses/[id]/read/[materialId]",
+      "directEntryRawBytes": 323053,
+      "directEntryGzipBytes": 102521,
+      "chunks": [
+        {
+          "file": "static/chunks/1hp4pa_q7pzt2.js",
+          "rawBytes": 148261,
+          "gzipBytes": 48236
+        },
+        {
+          "file": "static/chunks/2whuw5seh8ltg.js",
+          "rawBytes": 36808,
+          "gzipBytes": 11464
+        },
+        {
+          "file": "static/chunks/01vvf5kjbww-0.js",
+          "rawBytes": 36365,
+          "gzipBytes": 10126
+        },
+        {
+          "file": "static/chunks/0mkz0u_iuy6x_.js",
+          "rawBytes": 31300,
+          "gzipBytes": 8985
+        },
+        {
+          "file": "static/chunks/3hfe7rk01gct7.js",
+          "rawBytes": 27447,
+          "gzipBytes": 8637
+        },
+        {
+          "file": "static/chunks/0_2rbwssdf0rq.js",
+          "rawBytes": 18658,
+          "gzipBytes": 5267
+        },
+        {
+          "file": "static/chunks/33_zzwyoivzbq.js",
+          "rawBytes": 13675,
+          "gzipBytes": 5217
+        },
+        {
+          "file": "static/chunks/21y1h6xhgs6d3.js",
+          "rawBytes": 8868,
+          "gzipBytes": 3604
+        },
+        {
+          "file": "static/chunks/3gal04wrtkcxt.js",
+          "rawBytes": 1355,
+          "gzipBytes": 759
+        },
+        {
+          "file": "static/chunks/34hpvpfav5s8_.js",
+          "rawBytes": 316,
+          "gzipBytes": 226
+        }
+      ],
+      "sourceModules": [
+        {
+          "name": "[project]/src/components/motion/motion-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/33_zzwyoivzbq.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/global-error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/3gal04wrtkcxt.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-bottom-bar.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-drawer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/nav.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/route-announcer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-overlays.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/(app)/courses/[id]/read/[materialId]/reading-view.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/(app)/courses/[id]/start-chat-button.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/0mkz0u_iuy6x_.js"
+          ],
+          "async": false
+        }
+      ]
+    },
+    {
+      "route": "(app)/portfolio",
+      "directEntryRawBytes": 298618,
+      "directEntryGzipBytes": 95658,
+      "chunks": [
+        {
+          "file": "static/chunks/1hp4pa_q7pzt2.js",
+          "rawBytes": 148261,
+          "gzipBytes": 48236
+        },
+        {
+          "file": "static/chunks/2whuw5seh8ltg.js",
+          "rawBytes": 36808,
+          "gzipBytes": 11464
+        },
+        {
+          "file": "static/chunks/01vvf5kjbww-0.js",
+          "rawBytes": 36365,
+          "gzipBytes": 10126
+        },
+        {
+          "file": "static/chunks/3hfe7rk01gct7.js",
+          "rawBytes": 27447,
+          "gzipBytes": 8637
+        },
+        {
+          "file": "static/chunks/0_2rbwssdf0rq.js",
+          "rawBytes": 18658,
+          "gzipBytes": 5267
+        },
+        {
+          "file": "static/chunks/33_zzwyoivzbq.js",
+          "rawBytes": 13675,
+          "gzipBytes": 5217
+        },
+        {
+          "file": "static/chunks/21y1h6xhgs6d3.js",
+          "rawBytes": 8868,
+          "gzipBytes": 3604
+        },
+        {
+          "file": "static/chunks/1qcf8ahmxq132.js",
+          "rawBytes": 6865,
+          "gzipBytes": 2122
+        },
+        {
+          "file": "static/chunks/3gal04wrtkcxt.js",
+          "rawBytes": 1355,
+          "gzipBytes": 759
+        },
+        {
+          "file": "static/chunks/34hpvpfav5s8_.js",
+          "rawBytes": 316,
+          "gzipBytes": 226
+        }
+      ],
+      "sourceModules": [
+        {
+          "name": "[project]/src/components/motion/motion-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/33_zzwyoivzbq.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/global-error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/3gal04wrtkcxt.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-bottom-bar.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-drawer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/nav.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/route-announcer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-overlays.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/onboarding/hero-reveal.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/(app)/portfolio/chat-proof-browser.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/1qcf8ahmxq132.js"
+          ],
+          "async": false
+        }
+      ]
+    },
+    {
+      "route": "(app)/admin",
+      "directEntryRawBytes": 316950,
+      "directEntryGzipBytes": 100626,
+      "chunks": [
+        {
+          "file": "static/chunks/1hp4pa_q7pzt2.js",
+          "rawBytes": 148261,
+          "gzipBytes": 48236
+        },
+        {
+          "file": "static/chunks/2whuw5seh8ltg.js",
+          "rawBytes": 36808,
+          "gzipBytes": 11464
+        },
+        {
+          "file": "static/chunks/01vvf5kjbww-0.js",
+          "rawBytes": 36365,
+          "gzipBytes": 10126
+        },
+        {
+          "file": "static/chunks/3hfe7rk01gct7.js",
+          "rawBytes": 27447,
+          "gzipBytes": 8637
+        },
+        {
+          "file": "static/chunks/26hrjl1lbkjzu.js",
+          "rawBytes": 25197,
+          "gzipBytes": 7090
+        },
+        {
+          "file": "static/chunks/0_2rbwssdf0rq.js",
+          "rawBytes": 18658,
+          "gzipBytes": 5267
+        },
+        {
+          "file": "static/chunks/33_zzwyoivzbq.js",
+          "rawBytes": 13675,
+          "gzipBytes": 5217
+        },
+        {
+          "file": "static/chunks/21y1h6xhgs6d3.js",
+          "rawBytes": 8868,
+          "gzipBytes": 3604
+        },
+        {
+          "file": "static/chunks/3gal04wrtkcxt.js",
+          "rawBytes": 1355,
+          "gzipBytes": 759
+        },
+        {
+          "file": "static/chunks/34hpvpfav5s8_.js",
+          "rawBytes": 316,
+          "gzipBytes": 226
+        }
+      ],
+      "sourceModules": [
+        {
+          "name": "[project]/src/components/motion/motion-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/33_zzwyoivzbq.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/global-error.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/3gal04wrtkcxt.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-bottom-bar.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/26hrjl1lbkjzu.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/mobile-drawer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/26hrjl1lbkjzu.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/nav.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/26hrjl1lbkjzu.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/route-announcer.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/26hrjl1lbkjzu.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-provider.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/26hrjl1lbkjzu.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/components/shell/shell-overlays.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/26hrjl1lbkjzu.js"
+          ],
+          "async": false
+        },
+        {
+          "name": "[project]/src/app/(app)/admin/admin-view.tsx",
+          "chunks": [
+            "/_next/static/chunks/0_2rbwssdf0rq.js",
+            "/_next/static/chunks/01vvf5kjbww-0.js",
+            "/_next/static/chunks/34hpvpfav5s8_.js",
+            "/_next/static/chunks/2whuw5seh8ltg.js",
+            "/_next/static/chunks/3hfe7rk01gct7.js",
+            "/_next/static/chunks/1hp4pa_q7pzt2.js",
+            "/_next/static/chunks/26hrjl1lbkjzu.js"
+          ],
+          "async": false
+        }
+      ]
+    }
+  ]
+}

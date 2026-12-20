@@ -1,0 +1,844 @@
+@import "tailwindcss";
+
+:root {
+  --mint-50: #ecf9f1;
+  --mint-100: #d4f5e2;
+  --mint-200: #b8edce;
+  --mint-300: #8fdcb0;
+  --mint-400: #6ec896;
+  --mint-500: #3a9a6a;
+  --mint-700: #1a5c3a;
+  --mint-900: #0d3320;
+
+  --lavender-100: #f1eaff;
+  --lavender-200: #e8dff5;
+  --lavender-300: #d4c5ed;
+  --lavender-400: #b8a0d8;
+  --lavender-500: #967abb;
+  --lavender-600: #7a5fa6;
+  --lavender-800: #3d2d5c;
+
+  --color-bg: #d4efdf;
+  --color-ink: #182c24;
+  --color-ink-muted: #42594d;
+  --color-ink-subtle: #587064;
+  --color-accent: var(--lavender-800);
+  --color-accent-green: var(--mint-700);
+  --button-bg: #0d3320;
+  --button-hover: #16482c;
+  --button-ink: #ffffff;
+
+  --surface-1: rgba(255, 255, 255, 0.86);
+  --surface-2: rgba(255, 255, 255, 0.68);
+  --surface-3: rgba(255, 255, 255, 0.22);
+  --surface-soft: rgba(235, 241, 236, 0.68);
+  --surface-strong: #ffffff;
+  --surface-frost: rgba(255, 255, 255, 0.93);
+  --border-soft: rgba(42, 77, 58, 0.12);
+  --border-ink: rgba(20, 36, 26, 0.08);
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-md: var(--radius);
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  /* Used as a mask, so the stroke colour inside is irrelevant: only its alpha
+     is read, and the visible colour comes from whatever paints through it. */
+  --chevron-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+  --shadow-glass:
+    0 1px 0 rgba(255, 255, 255, 0.6) inset,
+    0 8px 24px -12px rgba(26, 92, 58, 0.18);
+  --shadow-card: 0 12px 32px -16px rgba(26, 92, 58, 0.22);
+  --shadow-btn:
+    0 1px 0 rgba(255, 255, 255, 0.18) inset,
+    0 6px 16px -8px rgba(13, 51, 32, 0.45);
+
+  --text-2xs: clamp(11px, 0.35vw + 9px, 13px);
+  --text-xs: clamp(12px, 0.4vw + 10px, 14px);
+  --text-sm: clamp(14px, 0.5vw + 11px, 16px);
+  --text-base: clamp(15px, 0.6vw + 12px, 18px);
+  --text-lg: clamp(18px, 0.9vw + 13px, 24px);
+  --text-xl: clamp(22px, 1.3vw + 14px, 32px);
+  --text-2xl: clamp(28px, 2vw + 14px, 44px);
+  --text-3xl: clamp(36px, 2.8vw + 16px, 64px);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 56px;
+
+  --sidebar-w: clamp(220px, 16vw, 320px);
+  --rightpanel-w: clamp(200px, 14vw, 280px);
+  --content-max: 1180px;
+  --reading-max: 68ch;
+
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #191b1f;
+  --color-ink: #f2f3f5;
+  --color-ink-muted: #c2c5cd;
+  --color-ink-subtle: #a5aab5;
+  --color-white: #383b43;
+  --button-bg: #a9e1c4;
+  --button-hover: #c4edd8;
+  --button-ink: #183426;
+
+  /* Neutral graphite surfaces anchor dark mode. Mint is reserved for
+     interactive accents; green and lavender glows live behind the content. */
+  --lavender-100: #293c33;
+  --lavender-200: #344e40;
+  --lavender-300: #4c715c;
+  --lavender-400: #86b69a;
+  --lavender-500: #9ac8ae;
+  --lavender-600: #b4ddc5;
+  --lavender-800: #d7eade;
+
+  --mint-50: #252f2c;
+  --mint-100: #2d3e35;
+  --mint-200: #3d5849;
+  --mint-300: #8bc4a6;
+  --mint-400: #9ed2b7;
+  --mint-500: #a2d9bb;
+  --mint-700: #bce6d0;
+  --mint-900: #f2f3f5;
+
+  --surface-1: rgba(37, 39, 45, 0.97);
+  --surface-2: rgba(49, 52, 60, 0.82);
+  --surface-3: rgba(49, 52, 60, 0.5);
+  --surface-soft: rgba(44, 47, 54, 0.74);
+  --surface-strong: #272a31;
+  --surface-frost: rgba(28, 30, 35, 0.97);
+  --border-soft: rgba(224, 227, 235, 0.11);
+  --border-ink: rgba(224, 227, 235, 0.09);
+
+  --shadow-glass:
+    0 1px 0 rgba(255, 255, 255, 0.025) inset,
+    0 8px 24px -12px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 16px 40px -20px rgba(0, 0, 0, 0.55);
+  --shadow-btn:
+    0 1px 0 rgba(255, 255, 255, 0.16) inset, 0 5px 14px -8px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] body {
+  background-image:
+    radial-gradient(
+      ellipse 58% 65% at 95% 5%,
+      rgba(83, 172, 129, 0.23),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 55% 65% at 0% 95%,
+      rgba(150, 111, 196, 0.2),
+      transparent 72%
+    );
+}
+
+[data-theme="dark"] ::selection {
+  background: var(--lavender-300);
+  color: var(--lavender-800);
+}
+
+[data-theme="dark"] {
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+}
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.32);
+}
+
+[data-theme="dark"] kbd {
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .md-body code,
+[data-theme="dark"] .md-body pre {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.06) 25%,
+    rgba(255, 255, 255, 0.14) 50%,
+    rgba(255, 255, 255, 0.06) 75%
+  );
+  background-size: 200% 100%;
+}
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-ink: var(--color-ink);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-ink-subtle: var(--color-ink-subtle);
+  --color-accent: var(--color-accent);
+  --color-accent-green: var(--color-accent-green);
+
+  --color-mint-100: var(--mint-100);
+  --color-mint-200: var(--mint-200);
+  --color-mint-300: var(--mint-300);
+  --color-mint-500: var(--mint-500);
+  --color-mint-700: var(--mint-700);
+  --color-mint-900: var(--mint-900);
+
+  --color-lavender-100: var(--lavender-100);
+  --color-lavender-200: var(--lavender-200);
+  --color-lavender-300: var(--lavender-300);
+  --color-lavender-400: var(--lavender-400);
+  --color-lavender-800: var(--lavender-800);
+
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-surface-soft: var(--surface-soft);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius-lg);
+  --radius-pill: var(--radius-pill);
+
+  --text-2xs: var(--text-2xs);
+  --text-xs: var(--text-xs);
+  --text-sm: var(--text-sm);
+  --text-base: var(--text-base);
+  --text-lg: var(--text-lg);
+  --text-xl: var(--text-xl);
+  --text-2xl: var(--text-2xl);
+  --text-3xl: var(--text-3xl);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Tailwind v4's preflight dropped v3's `cursor: pointer` on buttons, so every
+   button in the app fell back to the UA default arrow. Restored here rather
+   than as a utility class on each one, and extended to the elements that are
+   clickable by role rather than by tag.
+
+   Deliberately inside @layer base: unlayered rules beat every layered one, so
+   an unlayered version of this would override the `disabled:cursor-not-allowed`
+   and `aria-disabled:cursor-wait` utilities the Button variants rely on. */
+@layer base {
+  button,
+  summary,
+  select,
+  [role="button"],
+  [role="tab"],
+  [role="radio"],
+  [role="option"],
+  [role="menuitem"],
+  [role="switch"],
+  input[type="checkbox"],
+  input[type="radio"],
+  input[type="range"],
+  input[type="file"],
+  input[type="submit"],
+  input[type="reset"],
+  input[type="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  [aria-disabled="true"] {
+    cursor: default;
+  }
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  /* The gradient lives on body's own background, not a fixed ::before.
+     Body's background propagates to the canvas, which paints the whole
+     viewport including any scrollbar gutter. A fixed pseudo-element is
+     sized to the ICB, which excludes the gutter, and left a bare
+     --color-bg stripe down the right edge whenever a gutter existed. */
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(
+      ellipse 65% 75% at 85% 15%,
+      rgba(209, 185, 241, 0.75),
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse 65% 75% at 10% 85%,
+      rgba(158, 220, 181, 0.58),
+      transparent 65%
+    ),
+    linear-gradient(150deg, #d1f0df 0%, #e0d3f1 55%, #c5e9d4 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  letter-spacing: -0.005em;
+  position: relative;
+  overflow: hidden auto;
+}
+
+/* Shell routes put everything inside a h-dvh frame whose <main> scrolls.
+   The document must never scroll there, or its scrollbar stacks on top of
+   main's. Scoped with :has() because the (legal) and auth routes render
+   outside the shell and do rely on real document scrolling. */
+body:has(> [data-app-shell]) {
+  overflow: hidden;
+}
+
+::selection {
+  background: var(--lavender-300);
+  color: var(--lavender-800);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--lavender-600);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+  }
+}
+
+:root {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(20, 36, 26, 0.25) transparent;
+}
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 36, 26, 0.22);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 36, 26, 0.38);
+}
+
+kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5em;
+  padding: 0.1em 0.45em;
+  border-radius: 6px;
+  border: 1px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 1px 0 rgba(20, 36, 26, 0.08);
+  font-family: var(--font-sans);
+  font-size: 0.85em;
+  font-weight: 500;
+  color: var(--color-ink-muted);
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  [data-no-print] {
+    display: none !important;
+  }
+  [data-proof-evidence] {
+    break-inside: avoid;
+  }
+  [data-proof-evidence]::details-content {
+    content-visibility: visible;
+  }
+  [data-proof-evidence] > :not(summary) {
+    display: block !important;
+  }
+  .glass {
+    box-shadow: none !important;
+    border-color: rgba(20, 36, 26, 0.15) !important;
+  }
+  [data-theme="dark"] {
+    --color-bg: #c8f0d8;
+    --color-ink: #14241a;
+    --color-ink-muted: #3a5242;
+    --color-ink-subtle: #4a6b57;
+    --color-white: #ffffff;
+    --lavender-100: #f1eaff;
+    --lavender-200: #e8dff5;
+    --lavender-300: #d4c5ed;
+    --lavender-400: #b8a0d8;
+    --lavender-600: #7a5fa6;
+    --lavender-800: #3d2d5c;
+    --mint-50: #ecf9f1;
+    --mint-100: #d4f5e2;
+    --mint-200: #b8edce;
+    --mint-300: #8fdcb0;
+    --mint-500: #3a9a6a;
+    --mint-700: #1a5c3a;
+    --mint-900: #0d3320;
+    --surface-1: rgba(255, 255, 255, 0.6);
+    --surface-2: rgba(255, 255, 255, 0.4);
+    --surface-soft: rgba(255, 255, 255, 0.18);
+    --border-soft: rgba(20, 36, 26, 0.15);
+    --border-ink: rgba(20, 36, 26, 0.08);
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@utility glass {
+  background: var(--surface-1);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-glass);
+}
+
+@utility glass-soft {
+  background: var(--surface-soft);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border-soft);
+}
+
+@utility glass-strong {
+  background: var(--surface-strong);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-glass);
+}
+
+@utility glass-frost {
+  background: var(--surface-frost);
+  border: 1px solid var(--border-soft);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    var(--shadow-glass);
+}
+
+@utility pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+  border: 1px solid var(--border-soft);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--color-ink-muted);
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+@utility shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.4) 25%,
+    rgba(255, 255, 255, 0.75) 50%,
+    rgba(255, 255, 255, 0.4) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer-sweep 1.6s linear infinite;
+}
+
+@keyframes caret-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+@utility stream-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  border-radius: 1px;
+  background: var(--lavender-600);
+  animation: caret-blink 1s steps(1) infinite;
+}
+
+@keyframes stream-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.6);
+  }
+}
+@utility stream-dot {
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-left: 1px;
+  vertical-align: baseline;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, var(--lavender-500), var(--lavender-600));
+  animation: stream-pulse 1.15s ease-in-out infinite;
+}
+
+@keyframes typing-bounce {
+  0%,
+  70%,
+  100% {
+    transform: translateY(0) scale(0.82);
+    opacity: 0.35;
+  }
+  35% {
+    transform: translateY(-5px) scale(1);
+    opacity: 1;
+  }
+}
+@utility typing-dot {
+  display: block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: var(--lavender-600);
+  animation-name: typing-bounce;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-duration: 1s;
+}
+
+/* The closed control is styled by Tailwind classes like any other field; what
+   could not be styled was the drop-down itself, which fell back to the OS
+   widget and its system-blue highlight on a plain white sheet.
+
+   appearance: base-select opts the select into the customizable-select model,
+   where the popup is a real element that ordinary CSS reaches. Every rule
+   lives behind @supports, so a browser without it keeps the native popup it
+   has always had rather than losing the arrow and getting nothing back. */
+@supports (appearance: base-select) {
+  @layer components {
+    .field-select,
+    .field-select::picker(select) {
+      appearance: base-select;
+    }
+
+    /* base-select turns the control into a flex box holding the selected text
+       and the arrow. Without this it packs to the top, which left the chevron
+       riding the first line instead of centred against the field. */
+    .field-select {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .field-select::picker(select) {
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      /* Opaque, not glass: a translucent panel let the settings text behind
+         it read straight through the options. */
+      background: var(--surface-strong);
+      box-shadow: var(--shadow-card);
+      padding: 0.25rem;
+      margin-top: 0.35rem;
+      /* Matches the control it drops out of rather than sizing to content. */
+      width: anchor-size(width);
+      max-height: 18rem;
+      overflow-y: auto;
+
+      /* The panel is in the top layer and toggles `display`, so a plain
+         transition would have nothing to run over. allow-discrete keeps the
+         element rendered for the length of the fade, and @starting-style below
+         supplies the frame it opens from. */
+      opacity: 0;
+      translate: 0 -0.25rem;
+      transition:
+        opacity 0.16s ease,
+        translate 0.16s ease,
+        display 0.16s allow-discrete,
+        overlay 0.16s allow-discrete;
+    }
+
+    .field-select:open::picker(select) {
+      opacity: 1;
+      translate: 0 0;
+    }
+
+    @starting-style {
+      .field-select:open::picker(select) {
+        opacity: 0;
+        translate: 0 -0.25rem;
+      }
+    }
+
+    .field-select option {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-radius: calc(var(--radius-md) - 0.25rem);
+      padding: 0.5rem 0.75rem;
+      color: var(--color-ink);
+      font-size: var(--text-xs);
+      cursor: pointer;
+    }
+
+    /* Neutral, the way the command palette highlights a row, rather than the
+       mint that is reserved for status. Mixed from --color-ink instead of a
+       flat white so it darkens on the light panel and lightens on the dark
+       one, which a fixed rgba could not do. */
+    .field-select option:hover,
+    .field-select option:focus {
+      background: color-mix(in srgb, var(--color-ink) 7%, transparent);
+      color: var(--color-ink);
+      outline: none;
+    }
+
+    .field-select option:checked {
+      background: color-mix(in srgb, var(--color-ink) 5%, transparent);
+      font-weight: 600;
+    }
+
+    .field-select option:checked:hover,
+    .field-select option:checked:focus {
+      background: color-mix(in srgb, var(--color-ink) 10%, transparent);
+    }
+
+    /* The selected row is already bold on a tinted ground, so the tick the
+       model inserts is only noise. */
+    .field-select option::checkmark {
+      display: none;
+    }
+
+    /* The model draws a solid triangle, which is heavier than anything else in
+       the app. Masking the pseudo-element replaces that glyph with the same
+       thin chevron the native control used, and keeps it a single colour we
+       can flip on open. */
+    .field-select::picker-icon {
+      content: "";
+      width: 1.05rem;
+      height: 1.05rem;
+      flex: none;
+      align-self: center;
+      margin-left: auto;
+      background-color: var(--color-ink-subtle);
+      -webkit-mask: var(--chevron-down) center / contain no-repeat;
+      mask: var(--chevron-down) center / contain no-repeat;
+      transition:
+        rotate 0.18s ease,
+        background-color 0.18s ease;
+    }
+
+    .field-select:hover::picker-icon {
+      background-color: var(--color-ink-muted);
+    }
+
+    .field-select:open::picker-icon {
+      rotate: 180deg;
+    }
+
+    /* The global reduce block only reaches `*` and ::before/::after, so the
+       picker and its icon have to be named. */
+    @media (prefers-reduced-motion: reduce) {
+      .field-select::picker(select),
+      .field-select::picker-icon {
+        transition-duration: 0.001ms;
+      }
+    }
+  }
+}
+
+@utility hide-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility text-hero-gradient {
+  background: linear-gradient(
+    120deg,
+    var(--mint-900) 0%,
+    var(--mint-700) 45%,
+    var(--lavender-800) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.md-body p {
+  margin: 0 0 0.5em;
+}
+.md-body p:last-child {
+  margin-bottom: 0;
+}
+.md-body ul,
+.md-body ol {
+  margin: 0.25em 0 0.5em;
+  padding-left: 1.25em;
+}
+.md-body ul {
+  list-style: disc;
+}
+.md-body ol {
+  list-style: decimal;
+}
+.md-body li {
+  margin: 0.15em 0;
+}
+.md-body code {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  font-size: 0.9em;
+}
+.md-body pre {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  overflow-x: auto;
+  margin: 0.5em 0;
+}
+.md-body pre code {
+  background: none;
+  padding: 0;
+}
+.md-body strong {
+  font-weight: 600;
+}
+.md-body blockquote {
+  border-left: 2px solid var(--lavender-300);
+  padding-left: var(--space-3);
+  color: var(--color-ink-muted);
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 0;
+}
+
+@keyframes thinking-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+.thinking-bar {
+  animation: thinking-slide 1.4s var(--ease-out) infinite;
+}
+
+/* Keep long replies, file names, and tables inside the reading column. */
+.md-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+}
+.md-body h1,
+.md-body h2,
+.md-body h3,
+.md-body h4 {
+  margin: 1.15em 0 0.5em;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.md-body h1 {
+  font-size: 1.6em;
+}
+.md-body h2 {
+  font-size: 1.35em;
+}
+.md-body h3 {
+  font-size: 1.15em;
+}
+.md-body > :first-child {
+  margin-top: 0;
+}
+.md-body a {
+  color: var(--lavender-800);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.md-body table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.md-body th,
+.md-body td {
+  padding: 0.65em 0.8em;
+  border: 1px solid var(--border-ink);
+  text-align: left;
+}
+.md-body th {
+  background: var(--surface-soft);
+  font-weight: 600;
+}
+.md-body hr {
+  margin: 1.25em 0;
+  border-color: var(--border-ink);
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-strong);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-card);
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (max-width: 639px) {
+  /* A readable input size also prevents automatic zoom on iOS. */
+  input:not([type="checkbox"]):not([type="radio"]),
+  textarea,
+  select {
+    font-size: max(16px, 1em);
+  }
+}

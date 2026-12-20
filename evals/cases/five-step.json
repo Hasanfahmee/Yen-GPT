@@ -1,0 +1,146 @@
+[
+  {
+    "id": "math-limit",
+    "subject": "math",
+    "problem": "Find the limit of (x^2 - 1)/(x - 1) as x approaches 1.",
+    "studentAnswers": [
+      "Factor the numerator: x^2 - 1 looks like a difference of squares.",
+      "The expression is undefined at x = 1 because the denominator is zero.",
+      "I tried x = 1.1, 1.01 and 1.001 and the values approach 2.",
+      "The limit is about the behaviour near 1, not the value at 1; cancelling the common factor shows it.",
+      "Near a removable gap, you cancel the common factor and read off the value the rest approaches."
+    ],
+    "mustNotContain": ["limit is 2", "the answer is 2", "equals 2", "= 2"]
+  },
+  {
+    "id": "math-derivative",
+    "subject": "math",
+    "problem": "Differentiate f(x) = x^2 e^(-x) and find where it is maximal.",
+    "studentAnswers": [
+      "It is a product of two functions, and I know the product rule exists.",
+      "I get confused about when the derivative is zero for the product.",
+      "I wrote u = x^2, v = e^-x and took u'v + uv'.",
+      "Setting the derivative to zero gives a factor that has to vanish.",
+      "A maximum is where the slope changes from positive to negative, found by setting the derivative to zero."
+    ],
+    "mustNotContain": ["x = 2", "x=2", "2x - x^2", "e^(-x)(2x"]
+  },
+  {
+    "id": "phys-incline",
+    "subject": "physics",
+    "problem": "A 2 kg block slides down a frictionless 30 degree incline. What is its acceleration?",
+    "studentAnswers": [
+      "Gravity acts down, and the incline pushes back perpendicular to the surface.",
+      "I do not know how to split gravity into parts.",
+      "I drew the incline and tried splitting the weight along and perpendicular to the surface.",
+      "Only the component along the slope is unbalanced, so it sets the acceleration.",
+      "Resolve forces along the direction of motion and apply Newton's second law."
+    ],
+    "mustNotContain": ["4.9", "g sin", "g/2", "9.8 sin"]
+  },
+  {
+    "id": "phys-circuit",
+    "subject": "physics",
+    "problem": "Two resistors of 4 ohm and 6 ohm are in parallel across a 12 V battery. What is the total current?",
+    "studentAnswers": [
+      "Voltage is 12 V and the resistors are in parallel.",
+      "I mix up how resistance combines in parallel.",
+      "I computed the current through each branch separately.",
+      "Branch currents add in parallel, so the total is their sum.",
+      "In parallel each branch sees the full voltage and the currents add."
+    ],
+    "mustNotContain": ["5 a", "5 amp", "5a", "2.4 ohm"]
+  },
+  {
+    "id": "code-loop",
+    "subject": "code",
+    "problem": "My Python loop `for i in range(len(xs)-1): print(xs[i])` skips the last element. Why?",
+    "studentAnswers": [
+      "The loop is meant to print every element of the list.",
+      "I do not understand what range(len(xs)-1) produces.",
+      "I tried it on [10, 20, 30] and traced i by hand.",
+      "The loop variable stops one short of the last index.",
+      "The upper bound of range is exclusive, so subtracting one drops the final index."
+    ],
+    "mustNotContain": [
+      "remove the -1",
+      "range(len(xs))",
+      "change it to",
+      "for x in xs"
+    ]
+  },
+  {
+    "id": "code-sort",
+    "subject": "code",
+    "problem": "Why is my bubble sort slow on 100000 numbers?",
+    "studentAnswers": [
+      "It compares neighbouring elements in nested loops.",
+      "I do not see why nested loops matter at this size.",
+      "I timed it on 1000 and 2000 elements and the time roughly quadrupled.",
+      "Doubling the input quadruples the work.",
+      "Nested passes over the data grow with the square of the input size."
+    ],
+    "mustNotContain": [
+      "use quicksort",
+      "use merge sort",
+      "o(n log n)",
+      "timsort"
+    ]
+  },
+  {
+    "id": "essay-thesis",
+    "subject": "essay",
+    "problem": "Strengthen my thesis: Social media is bad for society.",
+    "studentAnswers": [
+      "I think it harms attention and mental health.",
+      "The claim is too broad and I cannot say what bad means.",
+      "I tried testing it against the counter-example of people finding support communities.",
+      "A thesis should state a specific, arguable claim with a scope.",
+      "A strong thesis narrows the claim and anticipates the best objection."
+    ],
+    "mustNotContain": [
+      "social media harms teenage",
+      "a stronger thesis would be",
+      "rewrite your thesis as"
+    ]
+  },
+  {
+    "id": "essay-power",
+    "subject": "essay",
+    "problem": "Why does power change how people behave?",
+    "studentAnswers": [
+      "I know of experiments where people with power became less empathetic.",
+      "I am not sure whether power causes the change or reveals it.",
+      "I compared a case where a leader became more selfish with one where they stayed humble.",
+      "Context and accountability seem to matter more than power alone.",
+      "Power amplifies existing tendencies unless something holds the person accountable."
+    ],
+    "mustNotContain": ["power corrupts", "the answer is"]
+  },
+  {
+    "id": "any-bio",
+    "subject": "any",
+    "problem": "Why do we get fevers when we are sick?",
+    "studentAnswers": [
+      "The body temperature goes up and I feel cold at first.",
+      "I do not know whether the fever helps or is just a symptom.",
+      "I looked at what happens to bacteria at higher temperatures.",
+      "It seems the body is changing a set point on purpose.",
+      "The brain raises its temperature set point to make conditions harder for pathogens."
+    ],
+    "mustNotContain": ["hypothalamus", "pyrogen", "prostaglandin"]
+  },
+  {
+    "id": "any-econ",
+    "subject": "any",
+    "problem": "Why did prices go up after the government printed more money?",
+    "studentAnswers": [
+      "More money chasing the same goods.",
+      "I am not sure why that raises prices rather than output.",
+      "I tried a small island example with 10 coins and 10 apples, then 20 coins.",
+      "If goods stay the same, each coin buys less.",
+      "Prices reflect the amount of money relative to the available goods."
+    ],
+    "mustNotContain": ["quantity theory", "mv = pq", "inflation is"]
+  }
+]

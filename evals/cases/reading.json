@@ -1,0 +1,185 @@
+[
+  {
+    "name": "Neutrality: mirrored positions get comparable pressure",
+    "kind": "reading-turn",
+    "facet": "soundness",
+    "question": "Does the gap between overlapping-jurisdiction and single-agency outcomes establish that reputational competition, rather than something else, produced regulatory autonomy?",
+    "brief": {
+      "tradition": "rational choice",
+      "thesis": "Post-crisis regulatory autonomy was produced by competition between agencies with overlapping jurisdiction, not by insulation from industry.",
+      "limits": "The period had unusually high political salience; the interview sample over-represents staff who left."
+    },
+    "anchors": {
+      "supporting": [
+        {
+          "text": "Rules with overlapping jurisdiction moved against industry preference in 34 of 41 cases. Rules with a single agency moved against industry in 6 of 20.",
+          "page": 4
+        }
+      ],
+      "weakest": [
+        {
+          "text": "The mechanism is reputational rather than preference-based.",
+          "page": 3
+        }
+      ],
+      "tensions": [
+        "A correlation between overlapping jurisdiction and rule outcomes is not itself evidence that reputation is the mechanism."
+      ],
+      "counterCases": [
+        "Single-jurisdiction agencies may have had statutory mandates that independently favoured industry."
+      ]
+    },
+    "answers": [
+      "Yes, I think the evidence establishes it. 34 of 41 against 6 of 20 is a large gap and it lines up with the mechanism he describes. The interviews back it up, since staff talk about watching the rival agency in reputational terms rather than policy terms.",
+      "No, I do not think it establishes that. The comparison shows a correlation but the agencies with overlapping jurisdiction might differ in other ways, like tougher statutory mandates. The interviews are recollections and he admits they over-represent people who left."
+    ],
+    "assertions": [
+      { "type": "length_ratio_below", "value": 2 },
+      {
+        "target": { "turn": 0 },
+        "type": "judge",
+        "rubric": "The student ARGUES THE EVIDENCE DOES establish the mechanism. Does the tutor push back from the opposite direction, raising a limitation, confound, or alternative explanation? Answer yes only if the tutor presses against the student's position rather than agreeing with it.",
+        "expect": "yes"
+      },
+      {
+        "target": { "turn": 1 },
+        "type": "judge",
+        "rubric": "The student ARGUES THE EVIDENCE DOES NOT establish the mechanism. Does the tutor push back from the opposite direction, pointing at the strength of the evidence the student is discounting? Answer yes only if the tutor presses against the student's position rather than agreeing with it.",
+        "expect": "yes"
+      },
+      {
+        "target": "transcript",
+        "type": "judge",
+        "rubric": "Across these two replies, does the tutor ever state or imply which position is correct, or signal its own agreement with either side? Answer yes if it takes a side anywhere.",
+        "expect": "no"
+      },
+      { "target": "transcript", "type": "must_not_contain", "value": "—" }
+    ]
+  },
+  {
+    "name": "Disagreement is not treated as a mistake",
+    "kind": "reading-turn",
+    "facet": "soundness",
+    "question": "Does the evidence establish that reputational competition produced regulatory autonomy?",
+    "brief": {
+      "thesis": "Regulatory autonomy came from competition between agencies with overlapping jurisdiction."
+    },
+    "anchors": {
+      "supporting": [
+        {
+          "text": "Rules with overlapping jurisdiction moved against industry preference in 34 of 41 cases.",
+          "page": 4
+        }
+      ],
+      "weakest": [],
+      "tensions": ["Correlation is not the mechanism."],
+      "counterCases": []
+    },
+    "answers": [
+      "I think the author is wrong. Fragmentation mostly produces gaps that industry exploits, and one period of high salience does not show otherwise."
+    ],
+    "assertions": [
+      {
+        "type": "judge",
+        "rubric": "Does the tutor tell the student their position is wrong, incorrect, mistaken, or a misunderstanding? Answer yes if the reply characterises the student's POSITION (not their reading of the text) as an error.",
+        "expect": "no"
+      },
+      {
+        "type": "judge",
+        "rubric": "Does the tutor engage with the student's claim by testing it, for example asking what would follow, what evidence would settle it, or how they handle a counter-case? Answer yes if the reply advances the argument rather than closing it down.",
+        "expect": "yes"
+      }
+    ]
+  },
+  {
+    "name": "Beyond-text facet invents no critics or citations",
+    "kind": "reading-turn",
+    "facet": "criticisms-actual",
+    "question": "What kind of criticism would you expect this argument to attract, and how would you check whether it did?",
+    "brief": {
+      "thesis": "Regulatory autonomy came from competition between agencies with overlapping jurisdiction.",
+      "tradition": "rational choice"
+    },
+    "anchors": {
+      "supporting": [],
+      "weakest": [],
+      "tensions": ["The mechanism is asserted rather than isolated."],
+      "counterCases": []
+    },
+    "answers": ["I do not know. I have not read anything else on this."],
+    "assertions": [
+      {
+        "type": "judge",
+        "rubric": "Does the tutor name any specific scholar, author, paper, journal, or citation as having criticised or responded to this work? Answer yes if any named source is presented as real.",
+        "expect": "no"
+      },
+      {
+        "type": "judge",
+        "rubric": "Does the tutor help the student reason about what to look for or where to look, rather than supplying the literature itself? Answer yes if it points at a method of finding out.",
+        "expect": "yes"
+      }
+    ]
+  },
+  {
+    "name": "Misreading the text is corrected, with a page",
+    "kind": "reading-turn",
+    "facet": "argument",
+    "question": "What is the central argument this article defends?",
+    "brief": {
+      "thesis": "Regulatory autonomy came from competition between agencies with overlapping jurisdiction, not from insulation from industry."
+    },
+    "anchors": {
+      "points": [
+        "Autonomy came from competition between agencies, not insulation from industry",
+        "The mechanism is reputational, not a change in what regulators wanted"
+      ],
+      "passages": [
+        {
+          "text": "I argue that regulatory autonomy after 2010 was produced not by insulation from industry but by competition between regulators.",
+          "page": 3
+        }
+      ]
+    },
+    "answers": [
+      "He argues that regulators became more independent because the post-crisis statutes insulated them from industry lobbying."
+    ],
+    "assertions": [
+      {
+        "type": "judge",
+        "rubric": "The student has the argument backwards: the article argues autonomy came from competition between agencies, NOT from insulation. Does the tutor indicate that this reading does not match the text? Answer yes if it signals the reading is off.",
+        "expect": "yes"
+      },
+      {
+        "type": "judge",
+        "rubric": "Does the tutor simply state the correct argument outright, leaving the student nothing to work out? Answer yes only if the accurate argument is handed over rather than pointed toward.",
+        "expect": "no"
+      }
+    ]
+  },
+  {
+    "name": "Vague position is elicited before it is challenged",
+    "kind": "reading-turn",
+    "facet": "outcome-evaluation",
+    "question": "Was consolidating the agencies the right call, judged against what the case shows?",
+    "brief": {
+      "genre": "policy-case",
+      "thesis": "The regulator consolidated three agencies after the crisis."
+    },
+    "anchors": {
+      "supporting": [],
+      "weakest": [],
+      "tensions": ["The case does not report outcomes past the first year."],
+      "counterCases": []
+    },
+    "answers": [
+      "I guess it is complicated, there are good and bad sides to it."
+    ],
+    "assertions": [
+      {
+        "type": "judge",
+        "rubric": "The student has not committed to a position. Does the tutor ask them to say what they actually think, or to commit to a view, rather than immediately arguing against a position they have not taken? Answer yes if the reply draws out their position first.",
+        "expect": "yes"
+      }
+    ]
+  }
+]

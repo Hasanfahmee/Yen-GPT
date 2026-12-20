@@ -1,0 +1,1 @@
+ALTER TABLE "chat_attachments" ADD COLUMN "storage_deleted_at" timestamp with time zone;

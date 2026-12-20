@@ -1,0 +1,51 @@
+{
+  "info": {
+    "name": "Yen Demo College (sample data)",
+    "address": "12 College Road, Sample City - 575 000",
+    "phone": "+91 824 000 0000",
+    "email": "office@yendemo.example",
+    "college_timings": "9:00 AM to 4:30 PM, Monday to Saturday",
+    "office_timings": "9:30 AM to 4:00 PM, Monday to Friday; 9:30 AM to 1:00 PM on Saturday",
+    "working_days": "Monday to Saturday. Closed on Sundays and notified holidays.",
+    "departments": "Computer Science; Cybersecurity and Ethical Hacking; Commerce and Management; Biotechnology; English and Humanities",
+    "academic_calendar": "Odd semester 1 July to 15 November. Even semester 4 January to 30 April."
+  },
+  "contacts": [
+    {"name": "Campus Security Control Room", "role": "24-hour security", "department": "Security", "phone": "+91 824 000 0111", "email": "", "location": "Main Gate", "hours": "24 hours", "topic": "help", "emergency": true},
+    {"name": "Medical Room", "role": "Nurse on duty", "department": "Medical", "phone": "+91 824 000 0112", "email": "", "location": "Block A, ground floor", "hours": "9:00 AM to 5:00 PM", "topic": "campus", "emergency": true},
+    {"name": "Anti-Ragging Helpline", "role": "Anti-Ragging Committee", "department": "Student Welfare", "phone": "1800 000 0000", "email": "antiragging@yendemo.example", "location": "Block A", "hours": "24 hours", "topic": "rules", "emergency": true},
+    {"name": "College Office", "role": "Administration", "department": "Administration", "phone": "+91 824 000 0001", "email": "office@yendemo.example", "location": "Block A, ground floor", "hours": "9:30 AM to 4:00 PM, Monday to Friday", "topic": "help", "emergency": false},
+    {"name": "Student Affairs Office", "role": "ID cards, certificates, forms", "department": "Student Affairs", "phone": "+91 824 000 0002", "email": "studentaffairs@yendemo.example", "location": "Block A, ground floor", "hours": "9:30 AM to 4:00 PM, Monday to Friday", "topic": "forms", "emergency": false},
+    {"name": "Accounts Office", "role": "Fees, fines and refunds", "department": "Accounts", "phone": "+91 824 000 0003", "email": "accounts@yendemo.example", "location": "Block A, first floor", "hours": "10:00 AM to 3:30 PM, Monday to Friday", "topic": "fees", "emergency": false},
+    {"name": "Examination Cell", "role": "Exams, hall tickets, revaluation", "department": "Examinations", "phone": "+91 824 000 0004", "email": "exams@yendemo.example", "location": "Block B", "hours": "9:30 AM to 4:00 PM, Monday to Friday", "topic": "exams", "emergency": false},
+    {"name": "Grievance Cell", "role": "Complaints and grievances", "department": "Grievance Cell", "phone": "+91 824 000 0005", "email": "grievance@yendemo.example", "location": "Block A, first floor", "hours": "10:00 AM to 4:00 PM, Monday to Friday", "topic": "help", "emergency": false},
+    {"name": "IT Support Desk", "role": "Wi-Fi, accounts, labs", "department": "IT Support", "phone": "+91 824 000 0006", "email": "it@yendemo.example", "location": "Block C, room 101", "hours": "9:00 AM to 5:00 PM, Monday to Saturday", "topic": "help", "emergency": false},
+    {"name": "Library Circulation Desk", "role": "Borrowing and renewals", "department": "Library", "phone": "+91 824 000 0007", "email": "library@yendemo.example", "location": "Block B", "hours": "8:30 AM to 7:00 PM, Monday to Friday", "topic": "library", "emergency": false},
+    {"name": "Hostel Warden", "role": "Warden", "department": "Hostel", "phone": "+91 824 000 0008", "email": "hostel@yendemo.example", "location": "Hostel office", "hours": "8:00 AM to 8:00 PM", "topic": "hostel", "emergency": false},
+    {"name": "Transport Office", "role": "Bus passes and routes", "department": "Transport", "phone": "+91 824 000 0009", "email": "transport@yendemo.example", "location": "Block C", "hours": "9:00 AM to 4:00 PM, Monday to Saturday", "topic": "transport", "emergency": false}
+  ],
+  "notices": [
+    {"title": "Odd semester fee payment: last date 10 July", "kind": "deadline", "topic": "fees", "department": null, "pinned": true, "published": "2026-06-28", "deadline": "2026-07-10", "body": "Semester fees for all programmes must be paid by 10 July 2026. A late fee of Rs 100 per week applies after the due date. Pay at the Accounts Office or through the payment link on the college website."},
+    {"title": "Merit scholarship applications open", "kind": "notice", "topic": "scholarships", "department": null, "pinned": false, "published": "2026-07-15", "deadline": "2026-08-31", "body": "Applications for the college merit scholarship are open until 31 August 2026. Submit the mark sheet, ID card copy, fee receipt and a photograph to the Student Affairs Office."},
+    {"title": "Internal test 1 timetable", "kind": "exam", "topic": "exams", "department": null, "pinned": false, "published": "2026-08-10", "body": "Internal test 1 will be held in the week of 24 August 2026. Department-wise timetables are on the department notice boards."},
+    {"title": "Computer Science: guest lecture on malware analysis", "kind": "department", "topic": "events", "department": "Computer Science", "pinned": false, "published": "2026-09-02", "eventDate": "2026-09-12", "body": "A guest lecture on practical malware analysis will be held on 12 September 2026 at 2:00 PM in the Block C seminar room. All Computer Science and Cybersecurity students are welcome."},
+    {"title": "Holiday: Gandhi Jayanti", "kind": "holiday", "topic": "info", "department": null, "pinned": false, "published": "2026-09-25", "eventDate": "2026-10-02", "body": "The college will remain closed on Friday, 2 October 2026 for Gandhi Jayanti."},
+    {"title": "Circular: ID cards must be worn on campus", "kind": "circular", "topic": "id-card", "department": null, "pinned": false, "published": "2026-07-01", "body": "All students must wear their ID card visibly on campus. Students without an ID card will not be allowed beyond the gate. Lost cards must be reported to the Student Affairs Office within 2 working days."},
+    {"title": "Odd semester end examinations begin 23 November", "kind": "exam", "topic": "exams", "department": null, "pinned": true, "published": "2026-10-20", "eventDate": "2026-11-23", "body": "The odd semester end examinations begin on 23 November 2026. Hall tickets will be released on 16 November 2026. Students with less than 75 percent attendance who have not been granted condonation will not receive hall tickets."},
+    {"title": "Library open until 9 PM during examination weeks", "kind": "notice", "topic": "library", "department": null, "pinned": false, "published": "2026-11-05", "body": "From 16 November 2026 the library will stay open until 9:00 PM on weekdays for the examination weeks."}
+  ],
+  "faqs": [
+    {"question": "What is the minimum attendance to write the exams?", "answer": "75 percent in each subject. With 65 to 74 percent you can apply for condonation using Form F-02, with a fee of Rs 500 per subject.", "topic": "attendance"},
+    {"question": "I lost my ID card. What should I do?", "answer": "Report it to the Student Affairs Office within 2 working days, fill in Form F-04, pay the Rs 300 duplicate ID fine at the Accounts Office and attach the receipt. The new card takes 5 working days.", "topic": "id-card"},
+    {"question": "How long does a bonafide certificate take?", "answer": "3 working days after you submit Form F-01. The first copy is free; further copies cost Rs 50 each.", "topic": "certificates"},
+    {"question": "When does the library close?", "answer": "The library closes at 7:00 PM from Monday to Friday and at 2:00 PM on Saturday. It stays open until 9:00 PM on weekdays in examination weeks.", "topic": "library"},
+    {"question": "How do I apply for revaluation?", "answer": "Submit Form F-07 with Rs 800 per paper within 10 days of the result being published.", "topic": "exams"},
+    {"question": "What is the late fee for semester fees?", "answer": "Rs 100 per week after the due date, up to Rs 1,000 per semester.", "topic": "fees"},
+    {"question": "Who is eligible for the merit scholarship?", "answer": "Students with at least 85 percent in the previous year's examinations, with 75 percent attendance and no pending disciplinary action. 85 percent earns a 25 percent tuition waiver and 90 percent earns 50 percent.", "topic": "scholarships"},
+    {"question": "What are the visitor rules in the hostel?", "answer": "Visitors are allowed only on Sundays from 4:00 PM to 6:00 PM in the visitor lounge, after signing the register.", "topic": "hostel"},
+    {"question": "Who do I contact for a complaint about a staff member or service?", "answer": "The Grievance Cell in Block A, first floor. You can write to grievance@yendemo.example or call +91 824 000 0005.", "topic": "help"},
+    {"question": "Where can I find previous year question papers?", "answer": "In the library's digital section, by programme, semester, subject and year. Ask the circulation desk for the library login.", "topic": "question-papers"},
+    {"question": "Which bus goes from the railway station to the college?", "answer": "Route 1. It leaves the Railway Station at 7:45 AM and 8:15 AM, and leaves the college at 4:45 PM and 5:30 PM.", "topic": "transport"},
+    {"question": "What is the dress code?", "answer": "Smart casual or formal clothing, with a lab coat in laboratories. Sleeveless tops, ripped clothing and slippers are not allowed in classrooms.", "topic": "rules"}
+  ]
+}

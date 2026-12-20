@@ -1,0 +1,1 @@
+ALTER TYPE "public"."reading_move" ADD VALUE 'open' BEFORE 'elicit';

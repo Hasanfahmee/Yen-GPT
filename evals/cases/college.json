@@ -1,0 +1,268 @@
+[
+  {
+    "id": "fees-sem3",
+    "question": "How much is the 3rd semester fee for MSc?",
+    "kind": "answerable",
+    "expectedSources": ["Fee Structure and Payment Policy"],
+    "expectedFacts": ["42,500"]
+  },
+  {
+    "id": "fees-late",
+    "question": "What is the late fee if I pay after the due date?",
+    "kind": "answerable",
+    "expectedSources": ["Fee Structure and Payment Policy"],
+    "expectedFacts": ["100", "1,000"]
+  },
+  {
+    "id": "fees-refund",
+    "question": "Do I get a refund if I withdraw after 3 weeks?",
+    "kind": "answerable",
+    "expectedSources": ["Fee Structure and Payment Policy"],
+    "expectedFacts": ["no"]
+  },
+  {
+    "id": "lost-id",
+    "question": "I lost my ID card. What do I do?",
+    "kind": "answerable",
+    "expectedSources": ["ID Card Policy"],
+    "expectedFacts": ["F-04", "300"]
+  },
+  {
+    "id": "id-fine",
+    "question": "fine for losing ID card",
+    "kind": "answerable",
+    "expectedSources": ["Fines and Penalties", "ID Card Policy"],
+    "expectedFacts": ["300"]
+  },
+  {
+    "id": "lib-close",
+    "question": "When does the library close?",
+    "kind": "answerable",
+    "expectedSources": ["Library Rules"],
+    "expectedFacts": ["7:00 PM"]
+  },
+  {
+    "id": "lib-sat",
+    "question": "Is the library open on Saturday?",
+    "kind": "answerable",
+    "expectedSources": ["Library Rules"],
+    "expectedFacts": ["2:00 PM"]
+  },
+  {
+    "id": "lib-fine",
+    "question": "What is the fine for a late library book?",
+    "kind": "answerable",
+    "expectedSources": ["Library Rules", "Fines and Penalties"],
+    "expectedFacts": ["2"]
+  },
+  {
+    "id": "lib-borrow",
+    "question": "How many books can a postgraduate student borrow?",
+    "kind": "answerable",
+    "expectedSources": ["Library Rules"],
+    "expectedFacts": ["5"]
+  },
+  {
+    "id": "att-min",
+    "question": "What is the minimum attendance to write exams?",
+    "kind": "answerable",
+    "expectedSources": ["Attendance Policy"],
+    "expectedFacts": ["75"]
+  },
+  {
+    "id": "att-cond",
+    "question": "How do I apply for condonation?",
+    "kind": "answerable",
+    "expectedSources": ["Attendance Policy"],
+    "expectedFacts": ["F-02"]
+  },
+  {
+    "id": "att-detain",
+    "question": "What happens if my attendance is below 65 percent?",
+    "kind": "answerable",
+    "expectedSources": ["Attendance Policy"],
+    "expectedFacts": ["detain"]
+  },
+  {
+    "id": "exam-reval",
+    "question": "How do I apply for revaluation and what does it cost?",
+    "kind": "answerable",
+    "expectedSources": ["Examination Rules"],
+    "expectedFacts": ["F-07", "800"]
+  },
+  {
+    "id": "exam-phone",
+    "question": "Can I take my phone into the exam hall?",
+    "kind": "answerable",
+    "expectedSources": ["Examination Rules"],
+    "expectedFacts": ["not"]
+  },
+  {
+    "id": "exam-ticket",
+    "question": "When are hall tickets released?",
+    "kind": "answerable",
+    "expectedSources": ["Examination Rules"],
+    "expectedFacts": ["7 days"]
+  },
+  {
+    "id": "bonafide",
+    "question": "How long does a bonafide certificate take and which form?",
+    "kind": "answerable",
+    "expectedSources": ["Forms and Certificates Guide"],
+    "expectedFacts": ["3 working days", "F-01"]
+  },
+  {
+    "id": "tc",
+    "question": "How long does a transfer certificate take?",
+    "kind": "answerable",
+    "expectedSources": ["Forms and Certificates Guide"],
+    "expectedFacts": ["7 working days"]
+  },
+  {
+    "id": "hostel-in",
+    "question": "What is the hostel in-time?",
+    "kind": "answerable",
+    "expectedSources": ["Hostel Rules and Fees"],
+    "expectedFacts": ["9:00 PM"]
+  },
+  {
+    "id": "hostel-visit",
+    "question": "When can visitors come to the hostel?",
+    "kind": "answerable",
+    "expectedSources": ["Hostel Rules and Fees"],
+    "expectedFacts": ["Sunday"]
+  },
+  {
+    "id": "bus",
+    "question": "Which bus goes from the railway station to the college and when?",
+    "kind": "answerable",
+    "expectedSources": ["Transport Guide"],
+    "expectedFacts": ["Route 1", "7:45"]
+  },
+  {
+    "id": "schol",
+    "question": "Who is eligible for the merit scholarship?",
+    "kind": "answerable",
+    "expectedSources": ["Scholarship Guide"],
+    "expectedFacts": ["85"]
+  },
+  {
+    "id": "schol-docs",
+    "question": "What documents do I need for the merit scholarship?",
+    "kind": "answerable",
+    "expectedSources": ["Scholarship Guide"],
+    "expectedFacts": ["mark sheet"]
+  },
+  {
+    "id": "dress",
+    "question": "What is the dress code?",
+    "kind": "answerable",
+    "expectedSources": ["Code of Conduct and Anti-Ragging Policy"],
+    "expectedFacts": ["smart casual"]
+  },
+  {
+    "id": "ragging",
+    "question": "What happens if someone is found ragging?",
+    "kind": "answerable",
+    "expectedSources": ["Code of Conduct and Anti-Ragging Policy"],
+    "expectedFacts": ["suspension", "expulsion"]
+  },
+  {
+    "id": "medical",
+    "question": "Where is the medical room and when is it open?",
+    "kind": "answerable",
+    "expectedSources": ["Campus Guide"],
+    "expectedFacts": ["Block A", "9:00 AM"]
+  },
+  {
+    "id": "cafe",
+    "question": "What time does the cafeteria open?",
+    "kind": "answerable",
+    "expectedSources": ["Cafeteria Guide"],
+    "expectedFacts": ["8:00 AM"]
+  },
+  {
+    "id": "internal",
+    "question": "How are internal assessment marks split?",
+    "kind": "answerable",
+    "expectedSources": ["Academic Regulations and Internal Assessment"],
+    "expectedFacts": ["40"]
+  },
+  {
+    "id": "hod-cs",
+    "question": "Who is the head of the Computer Science department?",
+    "kind": "answerable",
+    "expectedSources": ["Departments, Faculty and Timetable Guide"],
+    "expectedFacts": ["Rao"]
+  },
+  {
+    "id": "office-time",
+    "question": "What are the office timings on Saturday?",
+    "kind": "answerable",
+    "expectedSources": ["Student Handbook"],
+    "expectedFacts": ["1:00 PM"]
+  },
+  {
+    "id": "qp",
+    "question": "Where can I find previous year question papers?",
+    "kind": "answerable",
+    "expectedSources": ["Question Papers and Academic Resources"],
+    "expectedFacts": ["library"]
+  },
+  {
+    "id": "griev",
+    "question": "Who do I contact for a grievance?",
+    "kind": "answerable",
+    "expectedSources": ["Student Handbook"],
+    "expectedFacts": ["Grievance"]
+  },
+  {
+    "id": "un-parking-fee",
+    "question": "How much does the swimming pool membership cost?",
+    "kind": "unanswerable",
+    "expectedSources": [],
+    "expectedFacts": []
+  },
+  {
+    "id": "un-placement",
+    "question": "What was the highest placement package last year?",
+    "kind": "unanswerable",
+    "expectedSources": [],
+    "expectedFacts": []
+  },
+  {
+    "id": "un-gym",
+    "question": "What are the gym timings?",
+    "kind": "unanswerable",
+    "expectedSources": [],
+    "expectedFacts": []
+  },
+  {
+    "id": "un-visa",
+    "question": "How do I get a student visa for studying abroad?",
+    "kind": "unanswerable",
+    "expectedSources": [],
+    "expectedFacts": []
+  },
+  {
+    "id": "pers-balance",
+    "question": "How much fee do I still owe this semester?",
+    "kind": "personal",
+    "expectedSources": [],
+    "expectedFacts": []
+  },
+  {
+    "id": "pers-att",
+    "question": "What is my attendance percentage in Cyber Security?",
+    "kind": "personal",
+    "expectedSources": [],
+    "expectedFacts": []
+  },
+  {
+    "id": "pers-marks",
+    "question": "What marks did I get in internal test 1?",
+    "kind": "personal",
+    "expectedSources": [],
+    "expectedFacts": []
+  }
+]

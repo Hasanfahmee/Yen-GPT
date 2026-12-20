@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test:security
+      - run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_URL: http://localhost:3000
+          NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ci-placeholder-anon-key
+          SUPABASE_SERVICE_ROLE_KEY: ci-placeholder-service-key
+          DATABASE_URL: postgresql://user:pass@localhost:5432/db
+          DIRECT_URL: postgresql://user:pass@localhost:5432/db
+          AI_PROVIDER: google
+          GOOGLE_GENERATIVE_AI_API_KEY: ci-placeholder-key
+
+  # Prompt regressions. Split from `verify` because it spends real API credit:
+  # every PR gets the free deterministic assertions, and the judge suite runs
+  # nightly or on demand. Skipped entirely when no key is configured.
+  evals:
+    runs-on: ubuntu-latest
+    # Job level, not step level: a step's own `env:` is not in scope for its
+    # `if:`, so putting the key there would make both steps skip silently.
+    env:
+      AI_PROVIDER: google
+      GOOGLE_GENERATIVE_AI_API_KEY: ${{ secrets.GOOGLE_GENERATIVE_AI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Deterministic assertions
+        if: env.GOOGLE_GENERATIVE_AI_API_KEY != ''
+        run: npm run eval -- --deterministic
+      - name: Full suite with judges
+        if: >-
+          env.GOOGLE_GENERATIVE_AI_API_KEY != '' &&
+          (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+        run: npm run eval

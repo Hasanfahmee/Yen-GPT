@@ -1,0 +1,35 @@
+{
+  "method": "Manifest direct entry chunks only. Runtime/framework transitive chunks and async dependency loading are not a complete network budget.",
+  "results": [
+    {
+      "route": "auth/sign-in",
+      "beforeGzipBytes": 90525,
+      "afterGzipBytes": 90525,
+      "deltaGzipBytes": 0
+    },
+    {
+      "route": "(app)/chat/[[...chatId]]",
+      "beforeGzipBytes": 123687,
+      "afterGzipBytes": 123687,
+      "deltaGzipBytes": 0
+    },
+    {
+      "route": "(app)/courses/[id]/read/[materialId]",
+      "beforeGzipBytes": 102521,
+      "afterGzipBytes": 102521,
+      "deltaGzipBytes": 0
+    },
+    {
+      "route": "(app)/portfolio",
+      "beforeGzipBytes": 95658,
+      "afterGzipBytes": 95658,
+      "deltaGzipBytes": 0
+    },
+    {
+      "route": "(app)/admin",
+      "beforeGzipBytes": 98426,
+      "afterGzipBytes": 101944,
+      "deltaGzipBytes": 3518
+    }
+  ]
+}
